@@ -1,0 +1,40 @@
+{
+  "agent_name": "Farm Activity Analyzer Agent",
+  "agent_id": "69b8ed5c185cde004f30cd9a",
+  "description": "Analyzes logged farming activities for a crop batch, detects patterns of excessive pesticide/fertilizer usage, and generates structured alerts with severity levels and recommendations for the farmer",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "batch_id": "string",
+    "crop_name": "string",
+    "overall_safety_score": "string",
+    "total_activities_analyzed": "number",
+    "alerts": [
+      {
+        "severity": "string",
+        "title": "string",
+        "description": "string",
+        "recommendation": "string",
+        "affected_activity": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "batch_id": "The batch ID analyzed",
+    "crop_name": "Name of the crop analyzed",
+    "overall_safety_score": "Overall safety assessment",
+    "total_activities_analyzed": 0,
+    "alerts": [
+      {
+        "severity": "Alert severity level",
+        "title": "Short alert title",
+        "description": "Detailed description of the issue",
+        "recommendation": "Actionable recommendation for the farmer",
+        "affected_activity": "The activity type that triggered this alert"
+      }
+    ],
+    "summary": "Overall analysis summary paragraph"
+  }
+}

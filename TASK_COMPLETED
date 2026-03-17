@@ -1,0 +1,20 @@
+TrueFarm - Blockchain Agriculture Supply Chain Tracker
+Build completed successfully.
+
+Agents:
+- Farm Activity Analyzer Agent: 69b8ed5c185cde004f30cd9a
+- Supply Chain Narrator Agent: 69b8ed5cae3a530519abe1e3
+
+Files created:
+- app/globals.css (Heritage Premium theme)
+- app/page.tsx (Main page with state management)
+- app/sections/Sidebar.tsx
+- app/sections/Dashboard.tsx
+- app/sections/CropDetail.tsx
+- app/sections/SupplyChain.tsx
+- app/sections/QRVerification.tsx
+- app/sections/Expenses.tsx
+- workflow.json
+- workflow_state.json
+- response_schemas/farm_activity_analyzer_agent_response.json
+- response_schemas/supply_chain_narrator_agent_response.json

@@ -1,0 +1,44 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "farm_analyzer_agent",
+        "type": "Agent",
+        "label": "Farm Activity Analyzer Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69b8ed5c185cde004f30cd9a",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.3,
+        "top_p": 1
+      },
+      {
+        "id": "supply_narrator_agent",
+        "type": "Agent",
+        "label": "Supply Chain Narrator Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69b8ed5cae3a530519abe1e3",
+        "model": "gpt-4.1",
+        "provider": "openai",
+        "temperature": 0.5,
+        "top_p": 0.95
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "farm_analyzer_agent"
+      },
+      {
+        "source": "farm_analyzer_agent",
+        "target": "supply_narrator_agent"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "agents": [
+    {
+      "name": "Farm Activity Analyzer Agent",
+      "agent_id": "69b8ed5c185cde004f30cd9a",
+      "type": "independent",
+      "trigger": "Run AI Analysis button on Farmer Dashboard"
+    },
+    {
+      "name": "Supply Chain Narrator Agent",
+      "agent_id": "69b8ed5cae3a530519abe1e3",
+      "type": "independent",
+      "trigger": "Verify Batch on Consumer Verification Page"
+    }
+  ]
+}

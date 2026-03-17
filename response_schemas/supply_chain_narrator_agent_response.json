@@ -1,0 +1,52 @@
+{
+  "agent_name": "Supply Chain Narrator Agent",
+  "agent_id": "69b8ed5cae3a530519abe1e3",
+  "description": "Takes raw crop journey data (farm to harvest to transport to market) and generates a consumer-friendly narrative summary highlighting safety, transparency, and quality of the produce",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "batch_id": "string",
+    "crop_name": "string",
+    "narrative_title": "string",
+    "narrative_summary": "string",
+    "trust_score": "string",
+    "key_highlights": [
+      {
+        "icon": "string",
+        "label": "string",
+        "detail": "string"
+      }
+    ],
+    "journey_stages": [
+      {
+        "stage": "string",
+        "date": "string",
+        "description": "string"
+      }
+    ],
+    "safety_statement": "string"
+  },
+  "example_response": {
+    "batch_id": "The batch ID narrated",
+    "crop_name": "Name of the crop",
+    "narrative_title": "Engaging title for the crop story",
+    "narrative_summary": "Full narrative summary of the crop journey, 3-5 paragraphs",
+    "trust_score": "Overall trust verification status",
+    "key_highlights": [
+      {
+        "icon": "Icon name suggestion for this highlight",
+        "label": "Short label for the highlight",
+        "detail": "Brief detail about this highlight"
+      }
+    ],
+    "journey_stages": [
+      {
+        "stage": "Stage name (e.g., Planted, Harvested, In Transit, Delivered)",
+        "date": "Date of this stage",
+        "description": "Brief description of what happened at this stage"
+      }
+    ],
+    "safety_statement": "A concise safety assurance statement for the consumer"
+  }
+}
